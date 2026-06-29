@@ -1,8 +1,6 @@
 # 📊 Social Media Engagement Analytics
 
-A Python-based data analytics project that analyzes social media engagement metrics to uncover audience behavior, content performance, and engagement trends using Exploratory Data Analysis (EDA) and data visualization.
 
----
 
 ## 📌 Project Overview
 
