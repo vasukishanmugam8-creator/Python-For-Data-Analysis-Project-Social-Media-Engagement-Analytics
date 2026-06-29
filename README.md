@@ -32,20 +32,7 @@ This project focuses on analyzing social media engagement data to understand how
 
 ## 📁 Project Structure
 
-```
-Social-Media-Engagement-Analytics/
-│
-├── Social Media Engagement Analytics.ipynb
-├── dataset.csv
-├── requirements.txt
-├── README.md
-└── images/
-    ├── dashboard.png
-    ├── engagement_distribution.png
-    └── correlation_heatmap.png
-```
 
----
 
 ## 📊 Project Workflow
 
